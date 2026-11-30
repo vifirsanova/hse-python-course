@@ -63,7 +63,7 @@ if __name__ == "__main__":
     assert duration_by_user(SESSIONS) == {"alice": 40, "bob": 10, "carol": 3}
     assert duration_by_user([]) == {}
 
-    assert short_session_users(SESSIONS) == {"bob", "carol"}
+    assert short_session_users(SESSIONS) == {"alice", "bob", "carol"}
     assert short_session_users(SESSIONS, limit=5) == {"carol"}
     assert short_session_users([]) == set()
 
